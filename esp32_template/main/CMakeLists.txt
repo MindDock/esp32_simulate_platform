@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "camera_driver.c"
+        "audio_driver.c"
+        "motion_detector.c"
+        "audio_analyzer.c"
+        "tflite_inference.c"
+        "event_queue.c"
+        "pet_fsm.c"
+        "display_driver.c"
+        "audio_output.c"
+    INCLUDE_DIRS
+        "."
+        "../models"
+    REQUIRES
+        driver
+        esp_timer
+        nvs_flash
+        esp_camera
+        esp_tflite_micro
+        esp_dsp
+)
